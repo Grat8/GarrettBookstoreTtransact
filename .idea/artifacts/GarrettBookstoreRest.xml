@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="GarrettBookstoreRest">
+    <output-path>$PROJECT_DIR$/out/artifacts/GarrettBookstoreRest</output-path>
+    <root id="archive" name="GarrettBookstoreRest.war" />
+  </artifact>
+</component>
